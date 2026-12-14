@@ -1354,7 +1354,7 @@ function view(k){
 }
 function resize(){
   const w = stage.clientWidth, h = stage.clientHeight;
-  renderer.setSize(w,h,false); camera.aspect = w/h; camera.updateProjectionMatrix();
+  renderer.setSize(w,h,false); camera.aspect = w/h; camera.fov = w/h < 0.95 ? 58 : 42; camera.updateProjectionMatrix();
 }
 const v = new THREE.Vector3();
 function tick(){
